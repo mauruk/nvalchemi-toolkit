@@ -42,3 +42,9 @@ per-atom energy signals into a student with DistillationStrategy.
 student's own Langevin propagator, teacher labeling of visited frames, and a
 replay buffer mixed with a teacher-labeled reference dataset at a fixed replay
 ratio.
+
+**11 — Hydrogen Diffusion in bcc-Fe**: End-to-end interstitial H transport in
+periodic bcc-Fe with ``medium-mpa-0`` — variable-cell stress-free relaxation
+(``LBFGSVariableCell``), batched 3-path climbing-image NEB (``NEB`` +
+``ClimbingImageConfig``), and 20-replica multi-temperature ``NVTLangevin``
+Arrhenius diffusivity with Oriani vacancy-trapping analysis.
